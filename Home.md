@@ -4,7 +4,7 @@ Welcome to the Constrained-Shell-Mapping wiki!
 
 Page | Short description
 ------------ | -------------
-[Introduction](https://github.com/FaRodrigues/Constrained-Shell-Mapping/wiki/Introduction) | It explains some basic properties of the Hopf Fibration formalism and how they can be applied in the design of high-order modulations.
+[Introduction](https://github.com/FaRodrigues/Constrained-Shell-Mapping/wiki/The-Hopf-Fibration-formalism) | It explains some basic properties of the Hopf Fibration formalism and how they can be applied in the design of high-order modulations.
 [The Constrained Shell Mapping](https://github.com/FaRodrigues/Constrained-Shell-Mapping/wiki/Contrained-Shell) | It explains some basic properties of the Constrained Shell Mapping method and its main advantages.
 [Wolfram Mathematica](https://github.com/FaRodrigues/Constrained-Shell-Mapping/wiki/Mathematica-Tutorial) | Usage tutorials for the _Mathematica_ companion code.
 [Matlab Tutorials](https://github.com/FaRodrigues/Constrained-Shell-Mapping/wiki/Matlab-Tutorial)| Usage tutorials for the _Matlab_ companion code
