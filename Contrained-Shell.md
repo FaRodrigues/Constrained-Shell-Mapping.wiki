@@ -17,13 +17,6 @@ DAYS=10,
 MONTH=nov,
 YEAR=2019,
 KEYWORDS="Fiber Optic Communications; Coherent detection; 4D modulations; Hopf
-fibration; Shell Mapping",
-ABSTRACT="In this work we demonstrate by numerical analysis the geometry and mutual
-information performance of uncoded four-dimensional modulations whose
-Cayley-Dickson projection presents spatiotemporal distributions resembling
-both geometric and probabilistic shaping. These shapes are defined by the
-constrained shell mapping over the discrete Hopf fibration. In the specific
-case of four-dimensional modulations we employ the two-way map between the
-\(S^2\) and \(S^3\) spheres."
+fibration; Shell Mapping"
 }
 ```
